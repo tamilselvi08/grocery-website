@@ -1,0 +1,42 @@
+.create-account-container {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 2rem;
+  background-color: #f2fff0;
+  border: 1px solid #cbe8c2;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(34, 139, 34, 0.1);
+}
+
+.create-account-container h2 {
+  font-weight: bold;
+  color: #2e8b57;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.create-account-container .form-label {
+  font-weight: 500;
+  color: #3a593a;
+}
+
+.create-account-container .form-control {
+  border-color: #bce0bc;
+}
+
+.create-account-container .btn {
+  background-color: palegreen;
+  color: black;
+  font-weight: 600;
+  width: 100%;
+  border: 1px solid #8fcf8f;
+}
+
+.create-account-container .btn:hover {
+  background-color: #9feaa0;
+}
+
+.create-account-container .alert {
+  margin-top: 1rem;
+  text-align: center;
+}

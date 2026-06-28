@@ -1,0 +1,42 @@
+.order-container {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 2rem;
+  background-color: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 120, 200, 0.1);
+}
+
+.order-container h2 {
+  color: #007acc;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.order-container .form-label {
+  font-weight: 500;
+  color: #005f9e;
+}
+
+.order-container .form-control {
+  border-color: #addfff;
+}
+
+.order-container .btn {
+  background-color: #b3e0ff;
+  color: #003c66;
+  font-weight: 600;
+  width: 100%;
+  border: 1px solid #84c2f1;
+}
+
+.order-container .btn:hover {
+  background-color: #a4d8fa;
+}
+
+.order-container .alert {
+  margin-top: 1rem;
+  text-align: center;
+}
